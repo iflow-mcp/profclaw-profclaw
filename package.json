@@ -1,5 +1,5 @@
 {
-  "name": "profclaw",
+  "name": "@iflow-mcp/profclaw-profclaw",
   "version": "2.2.0",
   "description": "Smart, lightweight AI agent engine -- run locally on anything from a $10 board to a VPS",
   "main": "dist/index.js",
@@ -23,8 +23,8 @@
     }
   },
   "bin": {
-    "profclaw": "profclaw.mjs",
-    "profclaw-mcp": "./dist/mcp/server.js"
+    
+    "iflow-mcp-profclaw-profclaw": "./dist/mcp/server.js"
   },
   "files": [
     "profclaw.mjs",
